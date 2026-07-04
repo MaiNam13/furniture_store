@@ -1,0 +1,55 @@
+/* AuthModal.css - Custom styling for authentication screens */
+
+.auth-backdrop {
+  @apply absolute inset-0 bg-black/25 backdrop-blur-[2px] transition-opacity duration-300;
+}
+
+.auth-card {
+  @apply relative bg-white w-full p-5 md:p-6 rounded-2xl border border-[#8C5E3C]/10 shadow-[0_20px_50px_rgba(140,94,60,0.15)] z-10 transition-all duration-300 scale-100 flex flex-col items-center max-h-[calc(100vh-120px)] overflow-y-auto;
+}
+
+/* Hide scrollbar for auth-card */
+.auth-card::-webkit-scrollbar {
+  display: none;
+}
+.auth-card {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+.auth-label {
+  @apply block text-[10px] font-sans font-bold text-[#8C5E3C] uppercase tracking-wider mb-1;
+}
+
+.auth-input {
+  @apply w-full bg-[#FAF2EC] border border-[#8C5E3C]/10 rounded-xl px-3 py-2 font-sans text-sm text-[#231F1E] placeholder-[#C2B4AA] focus:outline-none focus:ring-1 focus:ring-[#8C5E3C]/30 focus:border-[#8C5E3C]/40 transition-all;
+}
+
+/* Override autofill styling */
+.auth-input:-webkit-autofill,
+.auth-input:-webkit-autofill:hover, 
+.auth-input:-webkit-autofill:focus, 
+.auth-input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 30px #FAF2EC inset !important;
+  -webkit-text-fill-color: #231F1E !important;
+}
+
+.auth-btn-submit {
+  @apply w-full bg-[#8C5E3C] hover:bg-[#72492D] text-white font-sans text-xs font-bold tracking-widest py-2.5 rounded-xl transition-all duration-300 flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed hover:shadow-lg mt-4;
+}
+
+.auth-divider {
+  @apply relative w-full my-3.5 text-center;
+}
+
+.auth-divider-line {
+  @apply absolute inset-x-0 top-1/2 -translate-y-1/2 border-t border-neutral-100;
+}
+
+.auth-divider-text {
+  @apply relative bg-white px-3 text-[9px] text-[#A09C9A] tracking-wider uppercase font-semibold;
+}
+
+.auth-btn-google {
+  @apply w-full flex items-center justify-center gap-2.5 border border-[#8C5E3C]/20 rounded-xl py-2.5 font-sans text-xs font-bold text-[#5C3D24] hover:bg-[#FAF6F2] transition-colors tracking-widest uppercase;
+}

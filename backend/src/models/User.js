@@ -27,6 +27,18 @@ const User = sequelize.define('User', {
     type: DataTypes.STRING,
     allowNull: false,
     defaultValue: 'user'
+  },
+  phone: {
+    type: DataTypes.STRING,
+    allowNull: true
+  },
+  otpCode: {
+    type: DataTypes.STRING,
+    allowNull: true
+  },
+  otpExpiresAt: {
+    type: DataTypes.DATE,
+    allowNull: true
   }
 }, {
   tableName: 'users',

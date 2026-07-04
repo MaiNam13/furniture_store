@@ -12,9 +12,9 @@ const startServer = async () => {
     await sequelize.authenticate();
     console.log('Database connection established successfully.');
 
-    // Sync database (creates tables if they do not exist)
-    await sequelize.sync();
-    console.log('Database synced.');
+    // Sync database (creates/alters tables if needed)
+    await sequelize.sync({ alter: true });
+    console.log('Database synced with alter: true.');
 
     app.listen(PORT, () => {
       console.log(`Server is running on port ${PORT}`);

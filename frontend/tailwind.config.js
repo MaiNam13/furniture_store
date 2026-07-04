@@ -16,8 +16,8 @@ export default {
         }
       },
       fontFamily: {
-        serif: ['Tahoma', 'Playfair Display', 'serif'],
-        sans: ['Tahoma', 'Outfit', 'sans-serif'],
+        serif: ['Tahoma', 'sans-serif'],
+        sans: ['Tahoma', 'sans-serif'],
       }
     },
   },

@@ -2,8 +2,8 @@ import * as authService from '../services/authService.js';
 
 export const register = async (req, res) => {
   try {
-    const { name, email, password, role } = req.body;
-    const user = await authService.registerUser({ name, email, password, role });
+    const { name, email, password, phone, role } = req.body;
+    const user = await authService.registerUser({ name, email, password, phone, role });
     res.status(201).json({ message: 'User registered successfully', user });
   } catch (error) {
     res.status(400).json({ message: error.message });
@@ -39,5 +39,25 @@ export const getProfile = async (req, res) => {
     res.status(200).json({ user });
   } catch (error) {
     res.status(404).json({ message: error.message });
+  }
+};
+
+export const forgotPassword = async (req, res) => {
+  try {
+    const { email } = req.body;
+    const result = await authService.forgotPassword({ email });
+    res.status(200).json(result);
+  } catch (error) {
+    res.status(400).json({ message: error.message });
+  }
+};
+
+export const resetPassword = async (req, res) => {
+  try {
+    const { email, otp, newPassword } = req.body;
+    const result = await authService.resetPassword({ email, otp, newPassword });
+    res.status(200).json(result);
+  } catch (error) {
+    res.status(400).json({ message: error.message });
   }
 };

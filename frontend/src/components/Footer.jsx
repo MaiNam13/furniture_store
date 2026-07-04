@@ -6,7 +6,7 @@ export default function Footer() {
       <div className="container mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-10">
         {/* Col 1 */}
         <div className="flex flex-col">
-          <div className="font-serif text-2xl font-bold text-[#5C3D24] mb-5">Lương Phát</div>
+          <div className="font-sans text-2xl font-bold text-[#5C3D24] mb-5">Lương Phát</div>
           <p className="text-sm leading-relaxed text-[#726E6C] mb-3 font-light">Địa chỉ: 123 Đường Lê Lợi, Quận 1, TP.Hồ Chí Minh</p>
           <p className="text-sm leading-relaxed text-[#726E6C] mb-3 font-light">Hotline: 1900 1234</p>
           <p className="text-sm leading-relaxed text-[#726E6C] mb-3 font-light">Email: info@luongphat.vn</p>
